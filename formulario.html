@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruta Verde RD | Proponer Ruta</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="main-header">
+    <div class="container header-flex">
+      <h1 class="logo">Ruta <span>Verde</span> RD</h1>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="formulario.html" class="nav-link active">Proponer Ruta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="form-wrapper">
+      <h2>Registrar propuesta de ruta</h2>
+      <p class="form-subtitle">
+        Formulario maquetado para agregar nuevas rutas o áreas naturales al directorio.
+      </p>
+
+      <form id="route-form" class="styled-form" action="#" method="post">
+        <div class="form-group">
+          <label for="nombre-ruta">Nombre de la ruta o lugar</label>
+          <input type="text" id="nombre-ruta" name="nombre-ruta" placeholder="Ej. Sendero Loma Alta" required />
+        </div>
+
+        <div class="form-group">
+          <label for="dificultad">Nivel de dificultad</label>
+          <select id="dificultad" name="dificultad">
+            <option value="facil">Fácil</option>
+            <option value="moderada">Moderada</option>
+            <option value="exigente">Exigente</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="ubicacion">Provincia o sector</label>
+          <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej. Jarabacoa / Santo Domingo" />
+        </div>
+
+        <div class="form-group">
+          <label for="descripcion">Descripción del recorrido</label>
+          <textarea id="descripcion" name="descripcion" rows="4" placeholder="Escribe detalles del terreno, duración estimada o acceso..."></textarea>
+        </div>
+
+        <ul class="checklist">
+          <li>Maqueta visual sin lógica programada (requisito de Fase 1).</li>
+          <li>Estilos compartidos mediante hoja externa <code>styles.css</code>.</li>
+        </ul>
+
+        <button type="submit" id="btn-enviar" class="btn btn-primary">Enviar propuesta</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="main-footer">
+    <div class="container footer-flex">
+      <p>Ruta Verde RD — Desarrollo de Aplicaciones Web (ISW-306)</p>
+      <a href="index.html" class="footer-link">Volver al inicio</a>
+    </div>
+  </footer>
+</body>
+</html>
